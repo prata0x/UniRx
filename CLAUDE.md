@@ -5,9 +5,6 @@ upstream (`neuecc/UniRx`) was publicly archived. The author has moved on to
 `Cysharp/R3`, which is not a drop-in successor, so this fork exists to keep
 UniRx usable for projects that still depend on it.
 
-@.claude/vendor/universal.md
-@.claude/vendor/product-repo.md
-
 ## Fork maintenance policy
 
 - Never open new issues or PRs against upstream (`neuecc/UniRx`) — it is
@@ -25,8 +22,9 @@ UniRx usable for projects that still depend on it.
 
 ## Issue tracking
 
-- This fork's own GitHub Issues are the backlog (`gh issue list`), not
-  upstream's.
+- This fork's own GitHub Issues are the backlog (`gh issue list`) — not
+  upstream's tracker, and not ad-hoc notes, TODO comments, or handoff
+  documents.
 - Label `upstream-port` groups issues created to track a ported (or
   port-candidate) upstream PR. Combine with `bug` / `enhancement` as fits
   the change. List with `gh issue list --label upstream-port`.
@@ -36,3 +34,10 @@ UniRx usable for projects that still depend on it.
   issues: file only items that need action (adopt as-is, adopt with
   changes) — skip/close-recommended items get a comment explaining why,
   not a new issue. One issue per item, not one per category.
+
+## Engineering conventions
+
+- Use Conventional Commits.
+- Once a blanket rule is confirmed ("for all X, do Y"), keep applying it
+  mechanically even as scope expands; raise a candidate exception as a
+  separate question instead of narrowing the rule unilaterally.
